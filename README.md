@@ -25,7 +25,7 @@ The script runs on Windows via **Git Bash** or **WSL**. Git Bash is included wit
 ## Quick Install
 
 ```bash
-git clone https://github.com/vois-audio/claude-code-voice-hook.git
+git clone https://github.com/praneybehl/claude-code-voice-hook.git
 cd claude-code-voice-hook
 ./install.sh
 ```
@@ -88,7 +88,7 @@ Vois includes 54 voices across 10 languages. Popular choices:
 | `bf_emma` | Natural British female |
 | `bm_george` | Professional British male |
 
-See the full voice library in the Vois app or at [vois.so/voices](https://vois.so/voices).
+See the full voice library in the Vois app or at [vois.so/features/voices](https://vois.so/features/voices).
 
 ## How It Works
 
@@ -129,6 +129,12 @@ rm ~/.claude/hooks/speak-response.sh
 ```bash
 export VOIS_ENABLED=0
 ```
+
+## Learn More
+
+For a detailed guide on adding voice output to AI coding agents (Claude Code, Claude Desktop, Codex CLI, and more), check out the blog post:
+
+**[Getting AI Coding Agents to Talk: Voice Output for Claude Code, Desktop & Beyond](https://vois.so/blog/ai-coding-agents-voice-output)**
 
 ## License
 
