@@ -1,5 +1,7 @@
 # Claude Code Voice Hook
 
+> **This project moved to [vois-so/agent-voice](https://github.com/vois-so/agent-voice).** agent-voice is a Claude Code plugin. When Claude completes a task, it speaks a short summary with a Vois Studio voice. It also has hooks for Codex, Cursor and Gemini CLI. This repository is archived.
+
 Make Claude Code speak its responses using local text-to-speech.
 
 Every time Claude finishes responding, the hook automatically:
